@@ -1,0 +1,21 @@
+n=int(input("Enter number:"))
+i=n
+while i>=1:
+    print()
+    j=1
+    while j<=n-i+1:
+        print(" ",end="")
+        j+=1
+    k=i
+    while k>=1:
+        print("*",end=" ")
+        k-=1
+    i-=1
+'''
+
+ * * * * *
+  * * * *
+   * * *
+    * *
+     *
+     '''            
